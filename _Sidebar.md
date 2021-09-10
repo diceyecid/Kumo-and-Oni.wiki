@@ -1,11 +1,9 @@
-Home
+### Home
+### Team Blog
+### Individual Blog
 
-Team Blog
-
-Individual Blog
-
-- Andrew
-- Jason
-- Nazanin
-- Ross
-- Vincent
+#### Andrew
+#### Jason
+#### Nazanin
+#### Ross
+#### Vincent
