@@ -1,11 +1,8 @@
-## Home
-
-## Team Blog
-
-## Individual Blog
-
-- Andrew
-- Jason
-- Nazanin
-- Ross
-- Vincent
+- Home
+- Team Blog
+- Individual Blogs
+  - Andrew
+  - Jason
+  - Nazanin
+  - Ross
+  - Vincent
