@@ -1,8 +1,8 @@
-# Home
+Home
 
-# Team Blog
+Team Blog
 
-# Individual Blog
+Individual Blog
 
 - Andrew
 - Jason
