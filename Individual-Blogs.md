@@ -1,9 +1,9 @@
-### [Andrew]()
+### [Andrew](https://github.com/diceyecid/iat410/wiki/Andrew's-Blog)
 
-### [Jason]()
+### [Jason](https://github.com/diceyecid/iat410/wiki/Jason's-Blog)
 
-### [Nazanin]()
+### [Nazanin](https://github.com/diceyecid/iat410/wiki/Nazanin's-Blog)
 
-### [Ross]()
+### [Ross](https://github.com/diceyecid/iat410/wiki/Ross'-Blog)
 
-### [Vincent]()
+### [Vincent](https://github.com/diceyecid/iat410/wiki/Vincent's-Blog)
