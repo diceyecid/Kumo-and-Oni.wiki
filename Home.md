@@ -2,12 +2,12 @@ Welcome to the Kumo and Oni wiki developed and maintained by team Flying Kunai!
 
 # Blogs
 
-[Team]()
+[Team](https://github.com/diceyecid/Kumo-and-Oni/wiki/Flying-Kunai-Team)
 
-[Andrew]()
+[Andrew](https://github.com/diceyecid/Kumo-and-Oni/wiki/Andrew's-Blog)
 
-[Jason]()
+[Jason](https://github.com/diceyecid/Kumo-and-Oni/wiki/Jason's-Blog)
 
-[Vincent]()
+[Ross](https://github.com/diceyecid/Kumo-and-Oni/wiki/Ross'-Blog)
 
-[Ross]()
+[Vincent](https://github.com/diceyecid/Kumo-and-Oni/wiki/Vincent's-Blog)
