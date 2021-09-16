@@ -6,12 +6,13 @@
 
 #### Summary
 
-This is summary...
+For this week, our team worked on the concept of our game. Our initial idea is to try to create a 3D unity project that contains battle, co-op, and puzzles elements. But after we knew that we can't use external assets, we changed our idea to a 2D game. We agreed that 2D will be easier and is a better target to approach. We want to spend more time on gameplay rather than visual animation.
+
 
 #### Contribution
 
-This is contribution...
+For this week, I brainstormed with my team, think about the proposal of our game, and decide on game elements. Also, I worked on the narrative of our game and help with the proposal doc.
 
 #### Reflection
 
-This is reflection...
+For this week, since it is the first week, we are still on the brainstorming page. We are keeping add new ideas to our concept and get rid of some of them. We will decide major game play next week.
