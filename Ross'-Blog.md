@@ -4,11 +4,11 @@
 
 ## Week 1
 
-#### Summary
+### Summary
 
 The team had been formed this week, we introduced ourselves and started to get to know each others. We have been generating ideas for our game and coming up with a concept. Through effective discussions, we came to an agreement of making a 2D side-scrolling adventure platform game with narrative elements set in a Japanese and fantasy world, with action, puzzle-solving, and co-op gameplay.
 
-#### Contribution
+### Contribution
 
 To start of the game development, I was conveying my ideas to my teammates and perceiving their ideas as well. Collectively, we developed a solid game concept. In addition, I was working on the proposal with the team. I was mainly focusing on the project timeline and the plan for prototyping. Towards the end of finalizing the proposal, I worked on polishing the bullet points into sentences and refined details of them. I have also reformatted the document into an aesthetically pleasing layout.
 
