@@ -52,4 +52,4 @@ First Level Mockup:
 
 ### Agenda
 
-For next week, we will focus on solidifying our game design. Especially in the aspects of game-world / background environment design and level / puzzle design. Moreover, we may be able to start initial prototyping towards the end of next week.
+For next week, we will be working on the first GDD, as well as solidifying our first-level design. At the same time, we will try to implement the basic visual assets into Unity and see if we need any major changes in the game.
