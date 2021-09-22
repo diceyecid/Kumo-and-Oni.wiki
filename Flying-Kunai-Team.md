@@ -38,10 +38,13 @@ Level Design: Andrew and Ross worked together to design a rough layout of the fi
 
 Technical: Jason did several tutorials online and started the Unity project for the team, making sure that the project is properly configured for a 2D platformer pixel game. 
 
-Art: Vincent created a tilesheet for the first level, as well as a mockup of how the first level should look like.
+Art: Vincent created a tilesheet for the first level, as well as a mockup of how the first level should look like. Some concept arts for the enemies are also created and discussed with the team.
 
 Puzzle Sketches: 
 [[/images/proposal-storyboard.png]]
+
+Enemies Designs:
+
 
 First Level Mockup: 
 [[/images/proposal-env.png]]
