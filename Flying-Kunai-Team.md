@@ -47,7 +47,7 @@ Enemies Designs:
 [[/images/enemies.png]]
 
 First Level Mockup: 
-[[/images/mockup.png]]
+[[/images/mockup.jpg]]
 
 
 ### Agenda
