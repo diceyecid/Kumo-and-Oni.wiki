@@ -12,13 +12,13 @@ For the second week, the team had decided on the visual of the enemies and some 
 
 #### Contribution
 
-While the team had been doing level design and visual design, I was tasked with learning the tutorials for 2D on unity. I had been mainly watching "Brackeys" on Youtube, tutorials about making 2D game on unity.
+While the team had been doing level design and visual design, I was tasked with learning the tutorials for 2D on unity. I had been mainly watching "Brackeys" on Youtube, tutorials about making 2D games on unity.
 
 https://www.youtube.com/playlist?list=PLPV2KyIb3jR6TFcFuzI2bB7TMNIIBpKMQ
 
-
 #### Reflection
 
+For this week, I am happy with what our team has been doing so far. I am a bit slow on watching the tutorials but I do know the basics of the tilemap and the character movement. I will have to invest more time finding tutorials character movement to use for our project.
 
 ## Week 1
 
