@@ -18,7 +18,7 @@ https://www.youtube.com/playlist?list=PLPV2KyIb3jR6TFcFuzI2bB7TMNIIBpKMQ
 
 #### Reflection
 
-For this week, I am happy with what our team has been doing so far. I am a bit slow on watching the tutorials but I do know the basics of the tilemap and the character movement. I will have to invest more time finding tutorials character movement to use for our project.
+For this week, I am happy with what our team has been doing so far. I am a bit slow on watching the tutorials but I do know the basics of the tilemap and the character movement. I will have to invest more time in finding tutorials about the character movement to use for our project.
 
 ## Week 1
 
