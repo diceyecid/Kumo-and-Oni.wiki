@@ -8,15 +8,26 @@
 
 ### Summary
 
-...
+The team have finalized the game concept and started to design for the game. The design tasks were distributed across the team, we each worked on a part to maximize efficiency and productivity. The first level including the tutorial stage has been roughly designed and it is ready to be prototyped. An initial tile map has been created as well, it is ready to be used to layout the background of the first level. The team is also learning to use Unity this week, our programmer went through some Unity tutorials online.
 
 ### Contribution
 
-...
+I have been working on puzzle and level design this week. I ideated many riddles and themes, and developed some concepts on relating the riddles with our narrative. They can be helpful to develop levels and puzzles closely integrated with our narrative.
+
+[[/images/cattle-concept.png]]
+[[/images/braille-concept.png]]
+[[/images/mirror-concept.png]]
+[[/images/iroha-concept.jpg]]
+
+Furthermore, I have developed the first level including the tutorial stage of the game with Andrew. We took into consideration that we are developing a cooperative game, so many challenges require two players to solve together. The sketch is rough at the moment, but it is enough to convey our idea in the team. I believe it is enough to be prototyped and tested.
+
+[[/images/tutorial-rough.png]]
+[[/images/leveldesign.png]]
+[[/images/1st-riddle-rough.png]]
 
 ### Reflection
 
-...
+The team was working great as I was expecting. We stated our expected contributions for this class when the team was formed and we agreed together. I think this week’s progress positively reflects the agreement. Going forward into the iterations, I would like to keep up the good work. Another minor thing to note was that there were time conflicts during this week and a little incoordination. I think this is fine since we are a newly formed team. In addition, we were able to quickly adapt to the changes and re-arrange meetings, which it did not really delay our progress.
 
 ## Week 1
 
