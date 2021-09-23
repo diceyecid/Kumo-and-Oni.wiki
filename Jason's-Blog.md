@@ -8,7 +8,17 @@
 
 #### Summary 
 
-For this week, the 
+For the second week, the team had decided on the visual of the enemies and some level design for the first level. The team had some ideas about the types of enemies. Also, some puzzles we created for the first level.
+
+#### Contribution
+
+While the team had been doing level design and visual design, I was tasked with learning the tutorials for 2D on unity. I had been mainly watching "Brackeys" on Youtube, tutorials about making 2D game on unity.
+
+https://www.youtube.com/playlist?list=PLPV2KyIb3jR6TFcFuzI2bB7TMNIIBpKMQ
+
+
+#### Reflection
+
 
 ## Week 1
 
