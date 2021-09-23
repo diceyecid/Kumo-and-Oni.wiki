@@ -2,6 +2,14 @@
 
 [Week 1](##week-1)
 
+[Week 2](##week-2)
+
+## Week 2
+
+#### Summary 
+
+For this week, the 
+
 ## Week 1
 
 #### Summary

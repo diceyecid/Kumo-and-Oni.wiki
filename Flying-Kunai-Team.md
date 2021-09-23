@@ -1,7 +1,35 @@
 ## Table of Content
 
-[Week 1](#week-1)
 [Week 2](#week-2)
+
+[Week 1](#week-1)
+
+
+## Week 2
+
+### Progress
+
+This week, the team finalized the majority of how the game should look and the feel it should deliver. We have had a few discussions about the types of challenges as well as their difficulty so that it can properly keep the players hooked into the game. 
+
+Level Design: Andrew and Ross worked together to design a rough layout of the first level as well as the tutorial before it. The layout includes types of enemies and raw sketches of puzzles. We also consider how to ramp up the challenges so that it does not confuse players but in fact, make them curious about the "hidden gems" of the game.
+
+Technical: Jason did several tutorials online and started the Unity project for the team, making sure that the project is properly configured for a 2D platformer pixel game. 
+
+Art: Vincent created a tilesheet for the first level, as well as a mockup of how the first level should look like. Some concept arts for the enemies are also created and discussed with the team.
+
+Puzzle Sketches: 
+[[/images/leveldesign.png]]
+
+Enemies Designs:
+[[/images/enemies.png]]
+
+First Level Mockup: 
+[[/images/mockup.jpg]]
+
+
+### Agenda
+
+For next week, we will be working on the first GDD, as well as solidifying our first-level design. At the same time, we will try to implement the basic visual assets into Unity and see if we need any major changes in the game.
 
 ## Week 1
 
@@ -28,28 +56,4 @@ In addition, the character concept were developed:
 
 For next week, we will focus on solidifying our game design. Especially in the aspects of game-world / background environment design and level / puzzle design. Moreover, we may be able to start initial prototyping towards the end of next week.
 
-## Week 2
 
-### Progress
-
-This week, the team finalized the majority of how the game should look and the feel it should deliver. We have had a few discussions about the types of challenges as well as their difficulty so that it can properly keep the players hooked into the game. 
-
-Level Design: Andrew and Ross worked together to design a rough layout of the first level as well as the tutorial before it. The layout includes types of enemies and raw sketches of puzzles. We also consider how to ramp up the challenges so that it does not confuse players but in fact, make them curious about the "hidden gems" of the game.
-
-Technical: Jason did several tutorials online and started the Unity project for the team, making sure that the project is properly configured for a 2D platformer pixel game. 
-
-Art: Vincent created a tilesheet for the first level, as well as a mockup of how the first level should look like. Some concept arts for the enemies are also created and discussed with the team.
-
-Puzzle Sketches: 
-[[/images/proposal-storyboard.png]]
-
-Enemies Designs:
-
-
-First Level Mockup: 
-[[/images/proposal-env.png]]
-
-
-### Agenda
-
-For next week, we will be working on the first GDD, as well as solidifying our first-level design. At the same time, we will try to implement the basic visual assets into Unity and see if we need any major changes in the game.
