@@ -1,7 +1,7 @@
 ## Table of Content
 
 [Week 1](##week-1)
-
+[Week 2](##week-2)
 ## Week 1
 
 #### Summary
@@ -16,3 +16,7 @@ For this week, I brainstormed with my team, think about the proposal of our game
 #### Reflection
 
 For this week, since it is the first week, we are still on the brainstorming page. We are keeping add new ideas to our concept and get rid of some of them. We will decide major game play next week.
+
+
+
+## Week 2
