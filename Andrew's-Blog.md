@@ -21,3 +21,15 @@ For this week, since it is the first week, we are still on the brainstorming pag
 
 
 ## Week 2
+
+#### Summary
+
+For this week, our team is preparing for the GDD. We separate the work. Jason works on unity project, Vicent keep works on the visual assets, and Ross and I work on the gameplay.
+
+#### Contribution
+
+For this week, Ross and I work on the gameplay. We finish the majority of the first level. We discuss the tutorials of our game and the setup and puzzles of the first level.
+
+#### Reflection
+
+For this week, we are working well. We keep work as a team and approach our target. For the next week, we will finish GDD and keep develop our game.
