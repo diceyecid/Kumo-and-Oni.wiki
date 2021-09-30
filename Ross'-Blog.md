@@ -1,8 +1,24 @@
 ## Table of Content
 
+[Week 3](##week-3)
+
 [Week 2](##week-2)
 
 [Week 1](##week-1)
+
+## Week 3
+
+### Summary
+
+The team has been working on the game design document this week. We analyzed our ideas and came up with the functional flowboard and narrative flowboard. We defined our primary gameplay mode including perspective and interaction models, as well as the core loops. In addition, we further polished our character design with details like gender, age, and backstory. Some concept shots on the game environment have also been mocked up to visualize our design.
+
+### Contribution
+
+I participated in the meetings and each member of the team was assigned a few tasks. I composed the functional flowboard and the narrative flowboard, where Vincent helped me with the visual sketches. I also formatted and organized the game design document into an aesthetically pleasing layout after all the members finished their tasks. As a side note, I have been sick for a few days this week, I was not contributing as much as the previous weeks.
+
+### Reflection
+
+The team was working well. The teammates have been very caring and understanding. I was been sick for a few days, they were considerate to accommodate for my delay in finishing my tasks. I think our progress has been delay by a little because of my incapability. However, I will try my best to catch up on the development side in next week. I appreciate having these supportive teammates.
 
 ## Week 2
 
