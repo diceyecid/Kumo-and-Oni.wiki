@@ -20,7 +20,7 @@ I participated in the meetings and each member of the team was assigned a few ta
 
 The team was working well. The teammates have been very caring and understanding. I was been sick for a few days, they were considerate to accommodate for my delay in finishing my tasks. I think our progress has been delay by a little because of my incapability. However, I will try my best to catch up on the development side in next week. I appreciate having these supportive teammates.
 
-[Back to top](#ross'-blog)
+[Back to top](#table-of-content)
 
 ## Week 2
 
@@ -47,7 +47,7 @@ Furthermore, I have developed the first level including the tutorial stage of th
 
 The team was working great as I was expecting. We stated our expected contributions for this class when the team was formed and we agreed together. I think this week’s progress positively reflects the agreement. Going forward into the iterations, I would like to keep up the good work. Another minor thing to note was that there were time conflicts during this week and a little incoordination. I think this is fine since we are a newly formed team. In addition, we were able to quickly adapt to the changes and re-arrange meetings, which it did not really delay our progress.
 
-[Back to top](#Ross'-Blog)
+[Back to top](#table-of-content)
 
 ## Week 1
 
@@ -65,4 +65,4 @@ We initially wanted to make a 2.5D game, which includes an extra depth dimension
 
 After the Greenlight Review, I realized that we mainly focused on developing the narratives and characters, and lacked on developing puzzle concepts. For the coming week, I will investigate more into the puzzle aspect of the game and the integration with our narrative and character abilities.
 
-[Back to top](#Ross'-Blog)
+[Back to top](#table-of-content)
