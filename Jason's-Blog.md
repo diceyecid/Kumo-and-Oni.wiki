@@ -8,12 +8,15 @@
 
 #### Summary 
 
-This week we have been doing the Game Design Doc V1
+This week we have been doing the Game Design Doc V1. We talked on Friday, Monday, and Tuesday nights to finish the doc. We went over the doc requirement together in the first meeting and separate the work afterward. On Tuesday night we refined our work and Ross made the final document.
 
 #### Contribution
 
+I was in charge of the primary gameplay mode part in the GDDV1. After we discussed it on Friday night, I refined the text and made some diagrams for the core loop, dual loop, and winning plays. I also did some tutorials on shooting and climbing walls for 2D games.
 
 #### Reflection
+
+I had some misunderstanding about the smart depth. I originally thought the winning play was built around the smart depth therefore I did not mention it in the GDD. 
 
 ## Week 2
 
