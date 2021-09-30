@@ -14,8 +14,12 @@ This week's work mostly focuses on the first GDD. We discussed majorly the core 
 Besides working on documenting the GDD, this week's contribution of mine is rendering the concept shot. I also finished the floor tile sheet of the first level in order to boost the prototyping speed.
 
 Concept Shot:
+
 [[/images/Concept_Shot.jpg]]
 
+Tilesheet:
+
+[https://drive.google.com/file/d/1E1FwVYyCsYSHm0-ra7bw7mtA38T1NpQj/view?usp=sharing]
 
 #### Reflection
 
