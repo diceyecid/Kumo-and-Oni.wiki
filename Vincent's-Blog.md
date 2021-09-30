@@ -19,7 +19,7 @@ Concept Shot:
 
 Tilesheet:
 
-[https://drive.google.com/file/d/1E1FwVYyCsYSHm0-ra7bw7mtA38T1NpQj/view?usp=sharing]
+![](https://drive.google.com/file/d/1E1FwVYyCsYSHm0-ra7bw7mtA38T1NpQj/view?usp=sharing)
 
 #### Reflection
 
