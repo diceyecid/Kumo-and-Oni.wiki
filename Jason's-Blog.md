@@ -8,7 +8,7 @@
 
 #### Summary 
 
-
+This week we have been doing the Game Design Doc V1
 
 #### Contribution
 
