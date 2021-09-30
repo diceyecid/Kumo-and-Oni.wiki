@@ -20,7 +20,7 @@ I participated in the meetings and each member of the team was assigned a few ta
 
 The team was working well. The teammates have been very caring and understanding. I was been sick for a few days, they were considerate to accommodate for my delay in finishing my tasks. I think our progress has been delay by a little because of my incapability. However, I will try my best to catch up on the development side in next week. I appreciate having these supportive teammates.
 
-[Back to top](#Ross'-Blog)
+[Back to top](#ross'-blog)
 
 ## Week 2
 
