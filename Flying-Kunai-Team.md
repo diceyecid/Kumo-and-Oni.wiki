@@ -16,6 +16,8 @@ Level Design: Ross developed the major functional flow board.
 Technical: Jason tried to use our own tilemap and sprites to replace the Sunnyland assets.
 Art: Vicent created the concept image of the game scene. Other teammates critic it, comment on top and make it looks better. 
 
+[Back to top](#table-of-content)
+
 ## Week 2
 
 ### Progress
@@ -42,6 +44,8 @@ First Level Mockup:
 
 For next week, we will be working on the first GDD, as well as solidifying our first-level design. At the same time, we will try to implement the basic visual assets into Unity and see if we need any major changes in the game.
 
+[Back to top](#table-of-content)
+
 ## Week 1
 
 ### Progress
@@ -67,4 +71,4 @@ In addition, the character concept were developed:
 
 For next week, we will focus on solidifying our game design. Especially in the aspects of game-world / background environment design and level / puzzle design. Moreover, we may be able to start initial prototyping towards the end of next week.
 
-
+[Back to top](#table-of-content)
