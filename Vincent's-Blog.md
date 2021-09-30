@@ -1,22 +1,25 @@
 ## Table of Content
-
-[Week 1](#week-1)
+[Week 3](#week-3)
 [Week 2](#week-2)
+[Week 1](#week-1)
 
-## Week 1
+## Week 3
 
 #### Summary
 
-The team agrees on the concept for the game, including genre, art style, target audience as well as communication methods and file-sharing options.
-Game Concept: A pixel co-op platformer game that depicts Kumo and Oni, the samurai/ninja duo. General interaction designs have been introduced in the meeting to deliver a brief description of the gameplay.
+This week's work mostly focuses on the first GDD. We discussed majorly the core loop and try to visualize the first basic skeleton of the first level. 
 
 #### Contribution
 
-As a visual artist, I created a few character concept sketches and presented the piece that I find most interesting "Kumo and Oni". I also did some more sketches to visualize the gameplay experience/color scheme/mood/storyboard. And last but not least is a pixel character mockup piece that is used to demonstrate the final look for the game.
+Besides working on documenting the GDD, this week's contribution of mine is rendering the concept shot. I also finished the floor tile sheet of the first level in order to boost the prototyping speed.
+
+Concept Shot:
+[[/images/Concept_Shot.jpg]]
+
 
 #### Reflection
 
-For this week, I think it's fantastic how our team quickly finalizes such a potential concept, as a result of an efficient brainstorming session. Additionally, it is important that our game is feasible without the use of external assets, and our team has tackled the problem fairly well by turning the dimension from 2.5D to 2D/Pixel art. 
+For this week, I think ideating for the core loop and smart depth of the game has bolstered the puzzle/adventure concept of the game. And I personally think that this is a good step for this game's development.
 
 ## Week 2
 
@@ -35,3 +38,19 @@ We also worked together as a team to conceptualize the types of enemies and I he
 #### Reflection
 
 For this week, I think our starting point is solid and everyone in the teams has a clear understanding of how the game is projecting, as everyone has successfully accomplished their assigned tasks. We are looking forward to reporting on the progress we've made in the GDD next week.
+
+## Week 1
+
+#### Summary
+
+The team agrees on the concept for the game, including genre, art style, target audience as well as communication methods and file-sharing options.
+Game Concept: A pixel co-op platformer game that depicts Kumo and Oni, the samurai/ninja duo. General interaction designs have been introduced in the meeting to deliver a brief description of the gameplay.
+
+#### Contribution
+
+As a visual artist, I created a few character concept sketches and presented the piece that I find most interesting "Kumo and Oni". I also did some more sketches to visualize the gameplay experience/color scheme/mood/storyboard. And last but not least is a pixel character mockup piece that is used to demonstrate the final look for the game.
+
+#### Reflection
+
+For this week, I think it's fantastic how our team quickly finalizes such a potential concept, as a result of an efficient brainstorming session. Additionally, it is important that our game is feasible without the use of external assets, and our team has tackled the problem fairly well by turning the dimension from 2.5D to 2D/Pixel art. 
+
