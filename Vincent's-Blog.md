@@ -1,6 +1,8 @@
 ## Table of Content
 [Week 3](#week-3)
+
 [Week 2](#week-2)
+
 [Week 1](#week-1)
 
 ## Week 3
@@ -17,9 +19,6 @@ Concept Shot:
 
 [[/images/Concept_Shot.jpg]]
 
-Tilesheet:
-
-![](https://drive.google.com/file/d/1E1FwVYyCsYSHm0-ra7bw7mtA38T1NpQj/view?usp=sharing)
 
 #### Reflection
 
