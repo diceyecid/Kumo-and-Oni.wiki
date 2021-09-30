@@ -8,7 +8,11 @@
 ## Week 3
 This week, we work on the first GDD. We met via Discord during Friday night, we went through the whole GDD doc, talks about the function flow and how the major game loop and depth of the game, and we separate the work. This discussion makes our goals more clear. After we split the work, everyone works on their parts, and we sum these up on Tuesday.
 
-On the other hand, we keep developing our project. Vicent create the concept image of the game scene
+On the other hand, we keep developing our project and try to left two main characters to have more characteristics.
+Designer: Andrew refined the narrative of the story.
+Level Design: Ross developed the major functional flow board.
+Technical: Jason tried to use our own tilemap and sprites to replace the Sunnyland assets.
+Art: Vicent created the concept image of the game scene. Other teammates critic it, comment on top and make it looks better. 
 
 ## Week 2
 
