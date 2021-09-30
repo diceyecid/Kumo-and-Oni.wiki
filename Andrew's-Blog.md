@@ -3,6 +3,9 @@
 [Week 1](##week-1)
 
 [Week 2](##week-2)
+
+[Week 3](##week-3)
+
 ## Week 1
 
 #### Summary
@@ -24,7 +27,7 @@ For this week, since it is the first week, we are still on the brainstorming pag
 
 #### Summary
 
-For this week, our team is preparing for the GDD. We separate the work. Jason works on unity project, Vicent keep works on the visual assets, and Ross and I work on the gameplay.
+For this week, our team is preparing for the GDD. We separate the work. Jason works on the unity project, Vicent keep works on the visual assets, and Ross and I work on the gameplay.
 
 #### Contribution
 
@@ -33,3 +36,18 @@ For this week, Ross and I work on the gameplay. We finish the majority of the fi
 #### Reflection
 
 For this week, we are working well. We keep work as a team and approach our target. For the next week, we will finish GDD and keep develop our game.
+
+
+## Week 3
+
+#### Summary
+
+For this week, our team is working on GDD. We followed the requirement of the GDD and develop the first GDD based on our discussion.
+
+#### Contribution
+
+For this week, I worked on the GDD with my team, and I developed the story to make it better.
+
+#### Reflection
+
+For this week, we created the first GDD, and get a more clear goal about our game. We get an idea of how to make our game better.
