@@ -16,7 +16,7 @@ I was in charge of the primary gameplay mode part in the GDDV1. After we discuss
 
 #### Reflection
 
-I had some misunderstanding about the smart depth. I originally thought the winning play was built around the smart depth therefore I did not mention it in the GDD. 
+I had some misunderstanding about the smart depth. I originally thought the winning play was built around the smart depth therefore I did not mention it in the GDDV1. 
 
 ## Week 2
 
