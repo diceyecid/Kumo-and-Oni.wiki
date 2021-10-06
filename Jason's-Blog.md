@@ -3,6 +3,21 @@
 [Week 1](##week-1)
 [Week 2](##week-2)
 [Week 3](##week-3)
+[Week 4](##week-4)
+
+## Week 4
+
+#### Summary 
+
+This week we are starting on our first prototype, we had meetings and decided who is going to do which part. I am doing the character control and coding as well as the camera control. Ross and Andrew are doing the level design. Vincent is doing character art and design. We do not have too many prefabs we can make for this prototype because most of the animation will be done in the next prototype.
+
+#### Contribution
+
+I am doing the 
+
+#### Reflection
+
+
 
 ## Week 3
 
