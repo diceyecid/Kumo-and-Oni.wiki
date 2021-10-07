@@ -6,6 +6,8 @@
 
 [Week 3](##week-3)
 
+[Week 4](##week-4)
+
 ## Week 1
 
 #### Summary
@@ -51,3 +53,18 @@ For this week, I worked on the GDD with my team, and I developed the story to ma
 #### Reflection
 
 For this week, we created the first GDD, and get a more clear goal about our game. We get an idea of how to make our game better.
+
+## Week 4
+
+#### Summary
+
+For this week, our team work on the first prototype. We discuss our target during meeting, we figured out that we were a bit behind, because other groups already work on the prototype. So we decided to spend more time on this project this week. We aim to finish the first prototype this week, so we can have more time to work on the document of the first playable.
+
+
+#### Contribution
+
+For this week, I meet with the team twice this week, we generate new ideas and I help to work with Unity. I created the map that Ross and I design a few weeks ago on Unity.
+
+#### Reflection
+
+For this week, since we are a bit behind, so we try to speed up and spend more time on this project. We will to finish the first prototype this week, and leave some time to the document part.

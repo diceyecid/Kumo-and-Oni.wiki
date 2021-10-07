@@ -1,4 +1,5 @@
 ## Table of Content
+
 [Week 3](#week-3)
 
 [Week 2](#week-2)
@@ -6,6 +7,7 @@
 [Week 1](#week-1)
 
 ## Week 3
+
 This week, we work on the first GDD. We met via Discord during Friday night, we went through the whole GDD doc, talks about the function flow and how the major game loop and depth of the game, and we separate the work. This discussion makes our goals more clear. After we split the work, everyone works on their parts, and we sum these up on Tuesday.
 
 On the other hand, we keep developing our project and try to left two main characters to have more characteristics.
@@ -13,6 +15,8 @@ Designer: Andrew refined the narrative of the story.
 Level Design: Ross developed the major functional flow board.
 Technical: Jason tried to use our own tilemap and sprites to replace the Sunnyland assets.
 Art: Vicent created the concept image of the game scene. Other teammates critic it, comment on top and make it looks better. 
+
+[Back to top](#table-of-content)
 
 ## Week 2
 
@@ -40,6 +44,8 @@ First Level Mockup:
 
 For next week, we will be working on the first GDD, as well as solidifying our first-level design. At the same time, we will try to implement the basic visual assets into Unity and see if we need any major changes in the game.
 
+[Back to top](#table-of-content)
+
 ## Week 1
 
 ### Progress
@@ -65,4 +71,4 @@ In addition, the character concept were developed:
 
 For next week, we will focus on solidifying our game design. Especially in the aspects of game-world / background environment design and level / puzzle design. Moreover, we may be able to start initial prototyping towards the end of next week.
 
-
+[Back to top](#table-of-content)

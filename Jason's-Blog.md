@@ -1,8 +1,23 @@
 ## Table of Content
 
-[Week 1](##week-1)
-[Week 2](##week-2)
-[Week 3](##week-3)
+[Week 1](#week-1)
+[Week 2](#week-2)
+[Week 3](#week-3)
+[Week 4](#week-4)
+
+## Week 4
+
+#### Summary 
+
+This week we are starting on our first prototype, we had meetings and decided who is going to do which part. I am doing the character control and coding as well as the camera control. Ross and Andrew are doing the level design. Vincent is doing character art and design. We do not have too many prefabs we can make for this prototype because most of the animation will be done in the next prototype.
+
+#### Contribution
+
+I am creating the characters' controls such as the movement, wall jump, double jump, range, and melee attacks. Also, I am setting up the in-game camera.
+
+#### Reflection
+
+I haven't gotten too much work done due to I have multiply assignments due this week, I will try to find some time to finish the part I am assigned. At the moment I am done with the character movement and jumping without the animations. 
 
 ## Week 3
 
