@@ -19,7 +19,7 @@ Since I'm in charge of the 'art' of the game, this week's main contribution from
 
 Character animation:
 
-[[/images/Concept_Shot.jpg]]
+[[/images/spearman_attack.gif]]
 
 
 #### Reflection
