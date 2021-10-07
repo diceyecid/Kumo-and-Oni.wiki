@@ -13,7 +13,7 @@ This week we are starting on our first prototype, we had meetings and decided wh
 
 #### Contribution
 
-I am doing the 
+I am creating the characters' controls such as the movement, wall jump, double jump, range, and melee attacks. Also, I am setting up the in-game camera.
 
 #### Reflection
 
