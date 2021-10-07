@@ -1,10 +1,28 @@
 ## Table of Content
 
+[Week 4](#week-4)
+
 [Week 3](#week-3)
 
 [Week 2](#week-2)
 
 [Week 1](#week-1)
+
+## Week 4
+
+### Summary
+
+This week the team has separated the tasks for our first prototype. We are in the progress of doing our tasks and finish them up to combine together as a whole later this week. We are also conceptualizing design for next level and secondary gameplay modes.
+
+### Contribution
+
+I have set up the GitHub repository and initialized an Unity project for our game. I have created multiple directories in the Assets folder for better file organization going forward in the process. I have also been working on the graphic user interface, and looking at some shader tutorials. I will be continue working on my part in the upcoming days.
+
+### Reflection
+
+The team has been working well. We have been working individually on our parts and asynchronously communicate with each other. We might have been lacking on some collaboration lately, but it should be happening in the coming days as we combine our work together and execute playtesting sessions. Overall, I think we are in a good shape going forward in the development.
+
+[Back to top](#table-of-content)
 
 ## Week 3
 
