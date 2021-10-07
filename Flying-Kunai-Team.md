@@ -1,10 +1,25 @@
 ## Table of Content
 
+[Week 4](#week-4)
+
 [Week 3](#week-3)
 
 [Week 2](#week-2)
 
 [Week 1](#week-1)
+
+## Week 4
+
+### Progress
+
+The team was on track this week. We have initialized a Unity project and divided up the work for the first playable. Andrew will be focusing on the environment and level implementations, which establishes the game world. Jason will be focusing on the character interactions, such as movements, attacks, and character abilities. Ross will be focusing on the graphic user interface, such as character statistic interfaces and shell menu. He will also look into shaders and try to incorporate some in further development. Vincent will focused on the visual assets for the game. He will continue to develop tile maps, sprites, and animations. As an example, this is one of the enemy animations he has done for this week:
+[[/images/spearman_attack.gif]]
+
+### Agenda
+
+For next week, we will be finishing up the tasks and combine the elements together. Then we will introduce the game to a few playtesters and acquire feedbacks. We will carefully consider the feedbacks and make improvement in the further iterations of the development.
+
+[Back to top](#table-of-content)
 
 ## Week 3
 
