@@ -17,7 +17,7 @@ I am creating the characters' controls such as the movement, wall jump, double j
 
 #### Reflection
 
-
+I haven't gotten too much work done due to I have multiply assignments due this week, I will try to find some time to finish the part I am assigned. At the moment I am done with the character movement and jumping without the animations. 
 
 ## Week 3
 
