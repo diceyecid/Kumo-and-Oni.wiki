@@ -13,6 +13,7 @@
 ### Progress
 
 The team was on track this week. We have initialized a Unity project and divided up the work for the first playable. Andrew will be focusing on the environment and level implementations, which establishes the game world. Jason will be focusing on the character interactions, such as movements, attacks, and character abilities. Ross will be focusing on the graphic user interface, such as character statistic interfaces and shell menu. He will also look into shaders and try to incorporate some in further development. Vincent will focused on the visual assets for the game. He will continue to develop tile maps, sprites, and animations. As an example, this is one of the enemy animations he has done for this week:
+
 [[/images/spearman_attack.gif]]
 
 ### Agenda
