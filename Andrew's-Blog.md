@@ -63,8 +63,8 @@ For this week, our team work on the first prototype. We discuss our target durin
 
 #### Contribution
 
-For this week, I work,
+For this week, I meet with the team twice this week, we generate new ideas and I help to work with Unity. I created the map that Ross and I design a few weeks ago on Unity.
 
 #### Reflection
 
-For this week, since it is the first week, we are still on the brainstorming page. We are keeping add new ideas to our concept and get rid of some of them. We will decide on major gameplay next week. 
+For this week, since we are a bit behind, so we try to speed up and spend more time on this project. We will to finish the first prototype this week, and leave some time to the document part.
