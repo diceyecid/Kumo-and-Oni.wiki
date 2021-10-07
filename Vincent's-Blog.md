@@ -1,9 +1,30 @@
 ## Table of Content
+[Week 4](#week-4)
+
 [Week 3](#week-3)
 
 [Week 2](#week-2)
 
 [Week 1](#week-1)
+
+## Week 4
+
+#### Summary
+
+Most of the progress from this week is in the technical aspect of the game. Creating a common depository and setting up the base project on Unity are the main accomplishments of this week's journal.
+
+#### Contribution
+
+Since I'm in charge of the 'art' of the game, this week's main contribution from me are several pixel sprites, along with a basic animation to test with our base Unity project.  
+
+Character animation:
+
+[[/images/Concept_Shot.jpg]]
+
+
+#### Reflection
+
+To be fair, this week is a slightly slow week, but I'm satisfied that the common ground has been met since we established a common depository.
 
 ## Week 3
 
