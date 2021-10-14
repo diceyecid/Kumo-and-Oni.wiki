@@ -8,6 +8,8 @@
 
 [Week 4](##week-4)
 
+[Week 5](##week-5)
+
 ## Week 1
 
 #### Summary
@@ -58,7 +60,7 @@ For this week, we created the first GDD, and get a more clear goal about our gam
 
 #### Summary
 
-For this week, our team work on the first prototype. We discuss our target during meeting, we figured out that we were a bit behind, because other groups already work on the prototype. So we decided to spend more time on this project this week. We aim to finish the first prototype this week, so we can have more time to work on the document of the first playable.
+For this week, our team work on the first prototype. We discuss our target during meeting, we figured out that we were a bit behind because other groups already work on the prototype. So we decided to spend more time on this project this week. We aim to finish the first prototype this week, so we can have more time to work on the document of the first playable.
 
 
 #### Contribution
@@ -67,4 +69,19 @@ For this week, I meet with the team twice this week, we generate new ideas and I
 
 #### Reflection
 
-For this week, since we are a bit behind, so we try to speed up and spend more time on this project. We will to finish the first prototype this week, and leave some time to the document part.
+For this week, since we are a bit behind, so we try to speed up and spend more time on this project. We will to finish the first prototype this week, and leave some time for the document part.
+
+## Week 5
+
+#### Summary
+
+For this week, our team keeps work on the prototype. We start work on the Unity project this week. We use those visual assets created by Vicent to fill in the Unity project. We created mechanics based on the map that I created last week. We modified the function of the two main characters. We create walk, attack, and jump functions, and some UI elements.
+
+
+#### Contribution
+
+For this week, I refine the walk and jump functions. And I add a few codes to the wall jump function to make it looks smooth and natural. Also, I add more mechanics to Oni and Kumo. I let Oni can press the ground, and Kumo can climb on the bottom of the rock.
+
+#### Reflection
+
+For this week, we finished the first prototype. It is not perfect and does not contain lots of content. But this prototype still functions well. Based on this prototype, we tested our game mechanics and basic functions. And this can help us find the future path.
