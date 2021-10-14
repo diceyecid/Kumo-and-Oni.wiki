@@ -14,6 +14,12 @@
 
 ### Progress
 
+This week we have our first prototype presented. In the first prototype, we have part of the first-level layout design done. At the moment, Kumo has basic left-right movement, double jump, wall jump, ceiling climbing, and range attack implemented. Oni also has basic left-right movement, jumping, and attack done. Based on the playtest sessions, the feedback we got was the keys for the controls need to be changed since not every laptop has keypads on the side and the space is not enough for two people if they both have to control using the keyboard. Also, more animations need to be added for visuals, for example, jumping, ceiling climbing and walking. Moreover, one tester points out the jumping motion on the characters is too "floaty" and "unrealistic". 
+
+### Agenda
+
+We will continue working on the first level, each team member will continue their role on the project. We will try to have more animations and upscale our pixel assets to make them look more clear. We will set up some puzzles on the first level as well.  
+
 ## Week 4
 
 ### Progress
