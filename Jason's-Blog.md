@@ -10,7 +10,10 @@
 
 #### Summary 
 
-This week we have our first prototype presentation. 
+This week we have our first prototype build finished. The prototype contains the basic character walking, jumping, attacking, and climbing. We also have the basic tile layout for testing. Some animations are added to give some visual feedback. 
+
+#### Contribution
+This week I have coded the scripts for the camera control, walking, jumping, and attacking via some unity tutorial on youtube. 
 
 ## Week 4
 
