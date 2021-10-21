@@ -1,5 +1,7 @@
 ## Table of Content
 
+[Week 6](#week-6)
+
 [Week 5](#week-5)
 
 [Week 4](#week-4)
@@ -9,6 +11,13 @@
 [Week 2](#week-2)
 
 [Week 1](#week-1)
+
+
+## Week 6
+
+### Summary
+
+This week's progress is mostly on the puzzle designs and refining ideas from the last playtesting sessions, as well as in-class feedbacks. We have decided on how to polish the characters' movements so that they appear more natural. Animations and backgrounds design are also put into consideration based on some peer feedback. Nonetheless, there are no major changes that have been made during this week.
 
 ## Week 5
 
