@@ -10,6 +10,9 @@
 
 [Week 5](#week-5)
 
+[Week 6](#week-6)
+
+
 ## Week 1
 
 #### Summary
@@ -85,3 +88,14 @@ For this week, I refine the walk and jump functions. And I add a few codes to th
 #### Reflection
 
 For this week, we finished the first prototype. It is not perfect and does not contain lots of content. But this prototype still functions well. Based on this prototype, we tested our game mechanics and basic functions. And this can help us find the future path.
+
+## Week 6
+
+#### Summary
+For this week, our team wrap up the prototype, we analyze the feedback of teaching team and game test to improve our game. After discussion, we split the work, so each person can do their works freely. Jason will work on the enemy, Vincent will keep create more visual assets, Ross and me are aim to finish the level design of the first level.
+
+#### Contribution
+For this week, I think the game mechanics of the first level is not good enough, so I search a few 2D scroller game such as Ori and Dead cells to get some new ideas to improve the first level.
+
+#### Reflection
+After this week, our team get a more clear aim for our game. And we will try to finish the first level design and create in the next week.
