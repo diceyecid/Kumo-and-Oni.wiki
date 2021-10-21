@@ -15,6 +15,9 @@ This week we have our first prototype build finished. The prototype contains the
 #### Contribution
 This week I have coded the scripts for the camera control, walking, jumping, and attacking via some unity tutorial on youtube. 
 
+#### Reflection
+I started late on the coding, which led to some delays in the overall prototype build. Due to this we only got two playtest sessions instead of three. For the next prototype, I will start early so we would have more time to find playtesters. 
+
 ## Week 4
 
 #### Summary 
