@@ -1,5 +1,9 @@
 ## Table of Content
 
+[Week 6](#week-6)
+
+[Week 5](#week-5)
+
 [Week 4](#week-4)
 
 [Week 3](#week-3)
@@ -7,6 +11,30 @@
 [Week 2](#week-2)
 
 [Week 1](#week-1)
+
+## Week 6
+
+### Summary
+
+This week the team has been off for better prepare for other classes. We are planning to resume the development and contribute more to the project in the coming week.
+
+### Contribution
+
+I had a week off since I had a lot of things for my other classes cramping together. I will certainly pull more work in the coming week to compensate.
+
+### Reflection
+
+We are going as planned. This is week has been a busy week for me, I apologize for not contributing enough. I will catch up to date in the following week.
+
+[Back to top](#table-of-content)
+
+## Week 5
+
+### Summary
+
+### Contribution
+
+### Reflection
 
 ## Week 4
 
