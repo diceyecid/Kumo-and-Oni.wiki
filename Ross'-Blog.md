@@ -1,5 +1,7 @@
 ## Table of Content
 
+[Week 7](#week-7)
+
 [Week 6](#week-6)
 
 [Week 5](#week-5)
@@ -11,6 +13,22 @@
 [Week 2](#week-2)
 
 [Week 1](#week-1)
+
+## Week 7
+
+### Summary
+
+This week we have divided up the work for alpha code and the planned out the tasks using a Kanban board. Moreover, we are currently working on fixing some issues in our previous code and assets. We have also been seeking for playtesters for our game, some of them generated great feedbacks. They will also be playtesting for our alpha code and help us improve.
+
+### Contribution
+
+After we have a clear plan for the MVP of alpha code, I am working on fixing the tilemap and the level layout in Unity. There were some resolution problems when exporting the previous tilemaps, so I am collaborating with Vincent to solve the issues. Moreover, I am working on refining the map of our level 1, I will be collaborating with Andrew to get the puzzles in place.
+
+### Reflection
+
+After talking to other groups and the sharing our progress, I think we are in a good shape with definite goal to work towards. I hope we can keep this up for the rest of the weeks. We generally had good communication and workload division. I am confident that we can achieve our goals in this class.
+
+[Back to top](#table-of-content)
 
 ## Week 6
 
