@@ -12,6 +12,7 @@
 
 [Week 6](#week-6)
 
+[Week 7](#week-7)
 
 ## Week 1
 
@@ -26,7 +27,7 @@ For this week, I brainstormed with my team, think about the proposal of our game
 
 #### Reflection
 
-For this week, since it is the first week, we are still on the brainstorming page. We are keeping add new ideas to our concept and get rid of some of them. We will decide on major gameplay next week.
+For this week, since it is the first week, we are still on the brainstorming page. We are keeping adding new ideas to our concept and getting rid of some of them. We will decide on major gameplay next week.
 
 
 
@@ -34,7 +35,7 @@ For this week, since it is the first week, we are still on the brainstorming pag
 
 #### Summary
 
-For this week, our team is preparing for the GDD. We separate the work. Jason works on the unity project, Vicent keep works on the visual assets, and Ross and I work on the gameplay.
+For this week, our team is preparing for the GDD. We separate the work. Jason works on the unity project, Vicent keep working on the visual assets, and Ross and I work on the gameplay.
 
 #### Contribution
 
@@ -42,7 +43,7 @@ For this week, Ross and I work on the gameplay. We finish the majority of the fi
 
 #### Reflection
 
-For this week, we are working well. We keep work as a team and approach our target. For the next week, we will finish GDD and keep develop our game.
+For this week, we are working well. We keep working as a team and approaching our target. For the next week, we will finish GDD and keep develop our game.
 
 
 ## Week 3
@@ -63,7 +64,7 @@ For this week, we created the first GDD, and get a more clear goal about our gam
 
 #### Summary
 
-For this week, our team work on the first prototype. We discuss our target during meeting, we figured out that we were a bit behind because other groups already work on the prototype. So we decided to spend more time on this project this week. We aim to finish the first prototype this week, so we can have more time to work on the document of the first playable.
+For this week, our team keeps working on the first prototype. We discuss our target during the meeting, we figured out that we were a bit behind because other groups were already working on the prototype. So we decided to spend more time on this project this week. We aim to finish the first prototype this week, so we can have more time to work on the document of the first playable.
 
 
 #### Contribution
@@ -72,13 +73,13 @@ For this week, I meet with the team twice this week, we generate new ideas and I
 
 #### Reflection
 
-For this week, since we are a bit behind, so we try to speed up and spend more time on this project. We will to finish the first prototype this week, and leave some time for the document part.
+For this week, since we are a bit behind, so we try to speed up and spend more time on this project. We will finish the first prototype this week, and leave some time for the document part.
 
 ## Week 5
 
 #### Summary
 
-For this week, our team keeps work on the prototype. We start work on the Unity project this week. We use those visual assets created by Vicent to fill in the Unity project. We created mechanics based on the map that I created last week. We modified the function of the two main characters. We create walk, attack, and jump functions, and some UI elements.
+For this week, our team keeps working on the prototype. We start work on the Unity project this week. We use those visual assets created by Vicent to fill in the Unity project. We created mechanics based on the map that I created last week. We modified the function of the two main characters. We create walk, attack, and jump functions, and some UI elements.
 
 
 #### Contribution
@@ -92,10 +93,22 @@ For this week, we finished the first prototype. It is not perfect and does not c
 ## Week 6
 
 #### Summary
-For this week, our team wrap up the prototype, we analyze the feedback of teaching team and game test to improve our game. After discussion, we split the work, so each person can do their works freely. Jason will work on the enemy, Vincent will keep create more visual assets, Ross and me are aim to finish the level design of the first level.
+For this week, our team wraps up the prototype, analyze the feedback of the teaching team, and game test to improve our game. After discussion, we split the work, so each person can do their works freely. Jason will work on the enemy, Vincent will keep creating more visual assets, Ross and I aim to finish the level design of the first level.
 
 #### Contribution
-For this week, I think the game mechanics of the first level is not good enough, so I search a few 2D scroller game such as Ori and Dead cells to get some new ideas to improve the first level.
+For this week, I think the game mechanics of the first level is not good enough, so I search a few 2D scroller games such as Ori and Dead cells to get some new ideas to improve the first level.
 
 #### Reflection
-After this week, our team get a more clear aim for our game. And we will try to finish the first level design and create in the next week.
+After this week, our team gets a more clear aim for our game. And we will try to finish the first level design and create it in the next week.
+
+
+## Week 7
+
+#### Summary
+For this week, our team keeps working at the first level. We meet up and talk about our plan and add lots of tasks to our to-do list. We will have a busy week. We plan to finish the first level before the next Monday.
+
+#### Contribution
+I finish the underground level design in Unity, and I add a few more brand new game mechanics to the game. Furthermore, I add some more new codes and modify old functions.
+
+#### Reflection
+Due to the wrong plan, we are a bit behind the schedule. So we plan to use this week to catch up. So we rescheduled our plan.
