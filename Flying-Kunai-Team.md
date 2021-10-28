@@ -1,5 +1,7 @@
 ## Table of Content
 
+[Week 7](#week-7)
+
 [Week 6](#week-6)
 
 [Week 5](#week-5)
@@ -12,6 +14,19 @@
 
 [Week 1](#week-1)
 
+## Week 7
+
+### Summary
+
+This week we have divided up the work for alpha code and the planned out the tasks using a Kanban board. We now have a clear direction of the MVP of alpha code and we will continue working on it during the upcoming week and aim for presenting a functional and playable level to the class. We have also been seeking for playtesters for our game, some of them generated great feedbacks. They will also be playtesting for our alpha code and help us improve.
+
+### Progress
+
+Other than what has already been mentioned in the summary, we have also been fixing our code. We encountered some difficulty when using Github, some of our members are struggling with merge conflicts and the pushing code. They took some time looking into those problems and hopefully things go smoothly for the rest of the weeks. Furthermore, we found out some issues with our assets, specifically the tilemap. Tiles are not displaying in the same resolution due to an issue during the tile export process. Fortunately, the issue does not seem like we need to modify a lot of things. We are investigating into that and trying to improve our game aesthetics.
+
+### Agenda
+
+Our plan for the upcoming week is to complete our task for the alpha code. Hopefully check off all the lists on the [Kanban board](https://github.com/diceyecid/Kumo-and-Oni/projects/1).
 
 ## Week 6
 
