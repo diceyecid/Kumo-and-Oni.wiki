@@ -1,5 +1,7 @@
 ## Table of Content
 
+[Week 8](#week-8)
+
 [Week 7](#week-7)
 
 [Week 6](#week-6)
@@ -13,6 +15,22 @@
 [Week 2](#week-2)
 
 [Week 1](#week-1)
+
+## Week 8
+
+### Summary
+
+This week we had a sprint and finished up our alpha code. I feel like we are in a good shape. We completed the solid structure of our first level, including the level tile-mapping, puzzle implementation, character interactions, animations, and so on. We also got a few playtesters to try out our game and further polished our game design document. Though, the first level is still imperfect, there are still some bugs we have to fix and feedbacks that we need to work on.
+
+### Contribution
+
+I was majorly focused on the level tile-mapping and puzzle implementations. I was in charged of laying out the surface ground of level 1 while Andrew was working on the underground of level 1. Furthermore, I implemented the surface level puzzles including moving platforms, ballista enemies, and underground entrance with torch puzzle. Overall, our team collectively did a good job of separating the work and putting the pieces together.
+
+### Reflection
+
+Even though we managed to accomplish our alpha code, it was not as smooth as it sounds. We encountered many difficulties with Github collaboration, especially with merge conflicts. I found it very difficult to resolve Unity merge conflicts as the files Unity generated were not "readable". The files are encoded in a special way that is hard for us to manually resolve git differences. After talking to our TA regarding to the issue, he suggested us to modularize our objects and work on individual parts without touching other people's files. Then we can synchronously/collaboratively combine our work into the main working space. I feel like this is a good idea, and we plan to try it out in our future iterations.
+
+[Back to top](#table-of-content)
 
 ## Week 7
 
