@@ -14,6 +14,8 @@
 
 [Week 7](#week-7)
 
+[Week 8](#week-8)
+
 ## Week 1
 
 #### Summary
@@ -112,3 +114,14 @@ I finish the underground level design in Unity, and I add a few more brand new g
 
 #### Reflection
 Due to the wrong plan, we are a bit behind the schedule. So we plan to use this week to catch up. So we rescheduled our plan.
+
+## Week 8
+
+#### Summary
+This week, our team finished the second deliverable, the alpha code. This is more complex than the first playable test, so our team spent a lot of time on top. After lots of conflicts with Github, we created a version. This version is not perfect, but not bad.
+
+#### Contribution
+This week, I created animations based on Vicent's art assets, and create animators for both characters. And I finished the underground level and functions. And I also implemented functions of other game objects such as ropes
+
+#### Reflection
+This week, our team output a not-perfect version of the first level. But we still got time to fix it. And for the next week, our team will work on the second level of the game.
