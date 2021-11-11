@@ -22,7 +22,7 @@
 
 This week our team work on the second deliverable, the alpha code. In this stage, we finished the first level of the game, and present it in the lecture. To be honest, this one is not perfect, it still has some bugs, for example, the animation of Kumo does not respond correctly. And we faced some problems with Github, the merge conflict cause we did some same stuff a few times. But after all, we made it.
 
-## Progress
+### Progress
 In this week, Vicent keeps working on the visual assets. He draws lots of different items, such as rope, ballista, etc., and different actions of characters. Andrew finished the underground level in Unity, modified functions, and create animations based on actions. Ross finishes the ground level, all functions of ground level, and the opening scene. Jason create a multiple-stage function of enemies to let enemies respond based on the character position.
 
 ### Agenda
