@@ -16,6 +16,8 @@
 
 [Week 8](#week-8)
 
+[Week 9](#week-9)
+
 ## Week 1
 
 #### Summary
@@ -125,3 +127,14 @@ This week, I created animations based on Vicent's art assets, and create animato
 
 #### Reflection
 This week, our team output a not-perfect version of the first level. But we still got time to fix it. And for the next week, our team will work on the second level of the game.
+
+## Week 9
+
+#### Summary
+This week our team start working on the second level of the game. We start thinking and designing the second level and debugging the first level. This stage will be faster than before. Because most codes and assets from the first level are reusable.
+
+#### Contribution
+I design all game mechanics for the second level.
+
+#### Reflection
+This week is the building up stage, we are preparing for the second level, and we plan to finish the second level next week.
