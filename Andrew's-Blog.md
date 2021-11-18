@@ -18,6 +18,8 @@
 
 [Week 9](#week-9)
 
+[Week 10](#week-10)
+
 ## Week 1
 
 #### Summary
@@ -138,3 +140,13 @@ I design all game mechanics for the second level.
 
 #### Reflection
 This week is the building up stage, we are preparing for the second level, and we plan to finish the second level next week.
+
+## Week 10
+
+#### Summary
+This week our team is working on the second level of the game. We created visual assets and, scenes and mechanics for the second level. And we plan to finish the second level before Friday, so we can have more time to develop the final level.
+
+#### Contribution
+I design all game mechanics for the second level. And I start work on Unity. I tried to create some scenes of the second level and those mechanics in Unity
+#### Reflection
+Our team work well this week, we made a plan, and everyone work for it. We plan to finish the second level this week, so we can leave more time for the final level and debug.
