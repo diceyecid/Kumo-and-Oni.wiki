@@ -1,4 +1,5 @@
 ## Table of Content
+[Week 9](#week-9)
 
 [Week 8](#week-8)
 
