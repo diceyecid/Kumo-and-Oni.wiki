@@ -1,5 +1,9 @@
 ## Table of Content
 
+[Week 10](#week-10)
+
+[Week 9](#week-9)
+
 [Week 8](#week-8)
 
 [Week 7](#week-7)
@@ -15,6 +19,32 @@
 [Week 2](#week-2)
 
 [Week 1](#week-1)
+
+## Week 10
+
+### Summary
+
+This week we designed the second level and came up with some cool cooperation mechanics. The second level will consist three maze as main puzzles, and an interesting hidden puzzle with two levels. The assets such as tile maps and sprites are been developing during the week. We also fixed some bugs on the first level based on some feedback we received from the class.
+
+### Contribution
+
+I worked together with Andrew to come up with the second level design. We planned to shorten it as the first level feels too long. The main puzzle mechanics have been developed, and they sounded like very attractive elements for the level. I am looking forward to implement them starting tomorrow.
+
+### Reflection
+
+The team has been working fine. We are collaborating together to complete our parts, trying to avoid merging conflicts. I am looking forward to playtest our second level and even the boss level! 
+
+[Back to top](#table-of-content)
+
+## Week 9
+
+### Summary
+
+### Contribution
+
+### Reflection
+
+[Back to top](#table-of-content)
 
 ## Week 8
 
