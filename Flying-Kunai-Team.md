@@ -17,7 +17,7 @@
 
 [Week 1](#week-1)
 
-## Week 8
+## Week 9
 
 ### Summary
 This week we are starting on our second level of the game. Vincent will continue to make pixel art for the game. Andrew will design the level layout and the puzzles on the second level. Ross will be doing bug solving and working with Andrew on the puzzles for the second level. Jason will be doing bug solving on the enemies and the animation.
