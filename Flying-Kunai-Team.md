@@ -1,4 +1,7 @@
 ## Table of Content
+
+[Week 10](#week-10)
+
 [Week 9](#week-9)
 
 [Week 8](#week-8)
@@ -17,6 +20,22 @@
 
 [Week 1](#week-1)
 
+## Week 10
+
+### Summary
+
+This week we designed the second level and came up with some cool cooperation mechanics. The second level will consist three maze as main puzzles, and an interesting hidden puzzle with two levels. The assets such as tile maps and sprites are been developing during the week. We also fixed some bugs on the first level based on some feedback we received from the class.
+
+### Progress
+
+We had a team meeting earlier this week to separate the workload between the fours of us. We collaborated together to finalize the fundamental structure design of level 2. We refined some elements in the first level. Moreover, some environments and testing pieces have been developed for level 2.
+
+### Agenda
+
+During the upcoming week, we will be completing the second level development. We will also be doing the final (boss) level design and try to come up with some attracting mechanics. Hopefully, we can have the boss level be implemented before submitting the beta code for next week.
+
+[Back to top](#table-of-content)
+
 ## Week 9
 
 ### Summary
@@ -27,6 +46,8 @@ The second level of the game is being designed and we had a team meeting on Wedn
 
 ### Agenda
 By next week our team will finish the level design for level and start to implement the coding on unity. 
+
+[Back to top](#table-of-content)
 
 ## Week 8
 
@@ -39,6 +60,8 @@ In this week, Vicent keeps working on the visual assets. He draws lots of differ
 
 ### Agenda
 For next week, Vicent will create visual assets for the second level. Andrew will design mechanics for the second level. Ross will create a bit more puzzles for the first level, and Jason will wrap up the first level and fix bugs.
+
+[Back to top](#table-of-content)
 
 ## Week 7
 
@@ -54,11 +77,15 @@ Other than what has already been mentioned in the summary, we have also been fix
 
 Our plan for the upcoming week is to complete our task for the alpha code. Hopefully check off all the lists on the [Kanban board](https://github.com/diceyecid/Kumo-and-Oni/projects/1).
 
+[Back to top](#table-of-content)
+
 ## Week 6
 
 ### Summary
 
 This week's progress is mostly on the puzzle designs and refining ideas from the last playtesting sessions, as well as in-class feedbacks. We have decided on how to polish the characters' movements so that they appear more natural. Animations and backgrounds design are also put into consideration based on some peer feedback. Nonetheless, there are no major changes that have been made during this week.
+
+[Back to top](#table-of-content)
 
 ## Week 5
 
@@ -69,6 +96,8 @@ This week we have our first prototype presented. In the first prototype, we have
 ### Agenda
 
 We will continue working on the first level, each team member will continue their role on the project. We will try to have more animations and upscale our pixel assets to make them look more clear. We will set up some puzzles on the first level as well.  
+
+[Back to top](#table-of-content)
 
 ## Week 4
 
