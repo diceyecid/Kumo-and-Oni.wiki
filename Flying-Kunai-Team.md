@@ -19,6 +19,17 @@
 ## Week 8
 
 ### Summary
+This week we are starting on our second level of the game. Vincent will continue to make pixel art for the game. Andrew will design the level layout and the puzzles on the second level. Ross will be doing bug solving and working with Andrew on the puzzles for the second level. Jason will be doing bug solving on the enemies and the animation.
+
+### Progress
+The second level of the game is being designed and we had a team meeting on Wednesday night to talk about and separate the workload on the game. The main focus is the second level of the game since the beta will be due in two weeks. For the second level, we are going to focus on the co-op puzzle rather than combat because from the feedback we got from the presentation the puzzle is more fun than the combat. We will also design different enemies corresponding to the Kumo and Oni so they will have a more distinct feature.
+
+### Agenda
+By next week our team will finish the level design for level and start to implement the coding on unity. 
+
+## Week 8
+
+### Summary
 
 This week our team work on the second deliverable, the alpha code. In this stage, we finished the first level of the game, and present it in the lecture. To be honest, this one is not perfect, it still has some bugs, for example, the animation of Kumo does not respond correctly. And we faced some problems with Github, the merge conflict cause we did some same stuff a few times. But after all, we made it.
 
